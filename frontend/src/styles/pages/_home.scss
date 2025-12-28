@@ -1,0 +1,39 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.home-page {
+    padding: 2rem 1rem;
+
+    .container {
+        max-width: $large-desktop;
+        margin: 0 auto;
+    }
+
+    &__title {
+        margin-bottom: 2rem;
+        text-align: center;
+        font-size: 2rem;
+        color: $primary-color;
+    }
+}
+
+.assignment-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+
+    @include tablet {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    @include desktop {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.loader {
+    text-align: center;
+    padding: 2rem;
+    font-size: 1.5rem;
+    color: $secondary-color;
+}
